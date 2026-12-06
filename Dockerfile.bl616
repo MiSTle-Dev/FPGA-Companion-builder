@@ -1,4 +1,4 @@
-ARG BL_SDK_TAG=v2.3.39
+ARG BL_SDK_TAG=v2.3.40
 
 FROM ubuntu:24.04
 
